@@ -91,6 +91,7 @@ Additions and improvements are welcome! Please make pull-requests.
 * **[gopass-secret-service](https://github.com/nikicat/gopass-secret-service)**: D-Bus [Secret Service](https://specifications.freedesktop.org/secret-service/latest/) provider backed by gopass, so desktop apps (browsers, Electron apps, NetworkManager) store their secrets in the password store.
 * **[gopass-tui](https://github.com/leitzler/gopass-tui)**: Terminal UI for pass/gopass.
 * **[gopass](https://github.com/cortex/gopass)**: Simple UI for password-store. (UNMAINTANED)
+* **[HardenedPass](https://danix.xyz/hardenedpass/)**: A Play-Services-free fork of Android Password Store, a pass client for Android
 * **[Identities](https://github.com/k8ieone/identities)**: Modern password-store client made for GNOME.
 * **[instantpass](https://github.com/instantos/instantpass)**: an [instantmenu](https://github.com/instantOS/instantMENU) frontend with support for pass-opt and pass-file.
 * **[krunner-pass](https://github.com/akermu/krunner-pass)**: Integrates krunner (KDE) with pass.
